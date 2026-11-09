@@ -50,7 +50,7 @@ With a particular interest in **emerging technologies and their real-world appli
 
 ### `certifications`
 
-`Blockchain Developer Nanodegree` · `R3 Corda Developer` · `Chainalysis KYT`
+`Google Project Manager Certification` · `Blockchain Developer Nanodegree` · `R3 Corda Developer` · `Chainalysis KYT`
 
 ---
 
